@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "current": {
     "color_body_bg": "#ffffff",
@@ -73,16 +82,16 @@
     "cart_collection": "",
     "cart_notes_enable": true,
     "cart_terms_conditions_enable": false,
-    "social_facebook_link": "https:\/\/www.facebook.com\/touchoffinland",
-    "social_instagram_link": "https:\/\/www.instagram.com\/touchoffinland",
+    "social_facebook_link": "https://www.facebook.com/touchoffinland",
+    "social_instagram_link": "https://www.instagram.com/touchoffinland",
     "share_twitter": false,
-    "favicon": "shopify:\/\/shop_images\/TOFSYMBOL_e9694ea3-b37d-4ff0-a3f0-476552a32401.png",
+    "favicon": "shopify://shop_images/TOFSYMBOL_e9694ea3-b37d-4ff0-a3f0-476552a32401.png",
     "search_type": "product",
     "predictive_search_enabled": false,
     "show_breadcrumbs": true,
     "show_breadcrumbs_collection_link": false,
     "collection_menu_link_list": "finnish-design-gifts",
-    "checkout_logo_image": "shopify:\/\/shop_images\/touch-of-finland-logo.png",
+    "checkout_logo_image": "shopify://shop_images/touch-of-finland-logo.png",
     "checkout_logo_position": "center",
     "checkout_logo_size": "medium",
     "checkout_body_background_color": "#ffffff",
@@ -120,7 +129,7 @@
           "bfdfc8ea-d4cb-48e0-a516-ad86c8178b4c": {
             "type": "logo",
             "settings": {
-              "logo": "shopify:\/\/shop_images\/touch-of-finland-99.png",
+              "logo": "shopify://shop_images/touch-of-finland-99.png",
               "desktop_logo_width": 270,
               "mobile_logo_width": 200
             }
@@ -146,7 +155,7 @@
           "popup_seconds": 60,
           "popup_days": 30,
           "popup_title": "Get 10% off your first purchase.",
-          "popup_text": "<p>Sign up today and we'll send you a 10% discount code towards your first purchase. Some restrictions apply.<\/p>",
+          "popup_text": "<p>Sign up today and we'll send you a 10% discount code towards your first purchase. Some restrictions apply.</p>",
           "color_scheme": "1",
           "enable_newsletter": true,
           "button_label": "Optional button",
@@ -170,11 +179,11 @@
             "disabled": true,
             "settings": {
               "enable_image": true,
-              "image": "shopify:\/\/shop_images\/cart_360x_30928bce-ed67-49bf-a7a6-50eab8799a6d.png",
+              "image": "shopify://shop_images/cart_360x_30928bce-ed67-49bf-a7a6-50eab8799a6d.png",
               "title": "Shop online, pick up in store!",
-              "text": "<p>Choose FREE Store Pickup at checkout.<\/p>",
+              "text": "<p>Choose FREE Store Pickup at checkout.</p>",
               "button_label": "Learn More",
-              "button_link": "shopify:\/\/pages\/local-pickup",
+              "button_link": "shopify://pages/local-pickup",
               "color_scheme": "1"
             }
           },
@@ -183,11 +192,11 @@
             "disabled": true,
             "settings": {
               "enable_image": true,
-              "image": "shopify:\/\/shop_images\/tof-e-gift-card_852d49d8-9866-4311-b8d6-f4166d4fb9f5.png",
+              "image": "shopify://shop_images/tof-e-gift-card_852d49d8-9866-4311-b8d6-f4166d4fb9f5.png",
               "title": "Get them what they want.",
-              "text": "<p>Not what you think they want.<\/p>",
+              "text": "<p>Not what you think they want.</p>",
               "button_label": "Shop eGift Cards",
-              "button_link": "shopify:\/\/products\/tof-e-gift-card",
+              "button_link": "shopify://products/tof-e-gift-card",
               "color_scheme": "3"
             }
           },
@@ -196,11 +205,11 @@
             "disabled": true,
             "settings": {
               "enable_image": true,
-              "image": "shopify:\/\/shop_images\/Untitled-10.png",
+              "image": "shopify://shop_images/Untitled-10.png",
               "title": "Don't pay extra for shipping.",
-              "text": "<p>Get FREE shipping on orders $99+*<\/p>",
+              "text": "<p>Get FREE shipping on orders $99+*</p>",
               "button_label": "Learn More",
-              "button_link": "shopify:\/\/pages\/shipping",
+              "button_link": "shopify://pages/shipping",
               "color_scheme": "1"
             }
           }
@@ -223,8 +232,7 @@
       },
       "recently-viewed": {
         "type": "recently-viewed",
-        "settings": {
-        }
+        "settings": {}
       },
       "toolbar": {
         "type": "toolbar",
@@ -232,7 +240,7 @@
           "68d471c8-9bd5-4bf8-9f66-b3ca3b385a54": {
             "type": "announcement",
             "settings": {
-              "richtext": "<p><em><strong>EXTENDED ONLINE ONLY:<\/strong><\/em><\/p><p><strong>Memorial Day Sale: 20% OFF EVERYTHING!<\/strong><\/p>",
+              "richtext": "<p><em><strong>EXTENDED ONLINE ONLY:</strong></em></p><p><strong>Memorial Day Sale: 20% OFF EVERYTHING!</strong></p>",
               "richtext_mobile": ""
             }
           }
@@ -301,7 +309,7 @@
         ],
         "settings": {
           "show_newsletter": true,
-          "newsletter_richtext": "<p>Join our newsletter for updates on sales, new arrivals & more<\/p>",
+          "newsletter_richtext": "<p>Join our newsletter for updates on sales, new arrivals & more</p>",
           "footer_main_menu": false,
           "show_copyright": true,
           "copyright_text": "",
@@ -328,22 +336,24 @@
         }
       }
     },
-    "content_for_index": [
-
-    ],
+    "content_for_index": [],
     "blocks": {
       "1630716072f4c2e641": {
-        "type": "shopify:\/\/apps\/judge-me-product-reviews\/blocks\/reviews_tab\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+        "type": "shopify://apps/judge-me-product-reviews/blocks/reviews_tab/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
         "disabled": true,
         "settings": {
           "position": "right"
         }
       },
       "1630716072bce9a496": {
-        "type": "shopify:\/\/apps\/judge-me-product-reviews\/blocks\/judgeme_core\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+        "type": "shopify://apps/judge-me-product-reviews/blocks/judgeme_core/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
         "disabled": false,
-        "settings": {
-        }
+        "settings": {}
+      },
+      "58813746745043486": {
+        "type": "shopify://apps/searchanise-search-filter/blocks/app-embed-v2/d8f24ada-02b1-458a-bbeb-5bf16d5c921e",
+        "disabled": false,
+        "settings": {}
       }
     }
   },
@@ -464,7 +474,7 @@
             "popup_seconds": 60,
             "popup_days": 30,
             "popup_title": "Get 10% off your first purchase.",
-            "popup_text": "<p>Sign up today and we&#x27;ll send you a 10% discount code towards your first purchase. Some restrictions apply.<\/p>",
+            "popup_text": "<p>Sign up today and we&#x27;ll send you a 10% discount code towards your first purchase. Some restrictions apply.</p>",
             "color_scheme": "2",
             "enable_newsletter": true,
             "button_label": "Optional button",
@@ -522,8 +532,7 @@
         },
         "recently-viewed": {
           "type": "recently-viewed",
-          "settings": {
-          }
+          "settings": {}
         },
         "toolbar": {
           "type": "toolbar",
@@ -565,7 +574,7 @@
           ],
           "settings": {
             "show_newsletter": true,
-            "newsletter_richtext": "<p>Subscribe today and get 10% off your first purchase<\/p>",
+            "newsletter_richtext": "<p>Subscribe today and get 10% off your first purchase</p>",
             "show_copyright": true,
             "copyright_text": "",
             "policies_menu": "policies"
@@ -707,7 +716,7 @@
             "popup_seconds": 5,
             "popup_days": 30,
             "popup_title": "Save 10% off your first purchase",
-            "popup_text": "<p>Sign up today and we&#x27;ll send you a 10% discount code towards your first purchase.<\/p>",
+            "popup_text": "<p>Sign up today and we&#x27;ll send you a 10% discount code towards your first purchase.</p>",
             "color_scheme": "3",
             "enable_newsletter": true,
             "button_label": "Optional button",
@@ -765,29 +774,25 @@
         },
         "recently-viewed": {
           "type": "recently-viewed",
-          "settings": {
-          }
+          "settings": {}
         },
         "toolbar": {
           "type": "toolbar",
           "blocks": {
             "0b066516-effd-470b-ba3b-fc9f69d6c6ae": {
               "type": "announcement",
-              "settings": {
-              }
+              "settings": {}
             },
             "cff431d4-9a3a-4622-a731-bd2d4c67a45c": {
               "type": "announcement",
-              "settings": {
-              }
+              "settings": {}
             }
           },
           "block_order": [
             "0b066516-effd-470b-ba3b-fc9f69d6c6ae",
             "cff431d4-9a3a-4622-a731-bd2d4c67a45c"
           ],
-          "settings": {
-          }
+          "settings": {}
         },
         "footer": {
           "type": "footer",
@@ -822,7 +827,7 @@
           ],
           "settings": {
             "show_newsletter": true,
-            "newsletter_richtext": "<p>Subscribe today and get 10% off your first purchase<\/p>",
+            "newsletter_richtext": "<p>Subscribe today and get 10% off your first purchase</p>",
             "show_copyright": true,
             "copyright_text": "",
             "policies_menu": "policies"
@@ -963,7 +968,7 @@
             "popup_seconds": 60,
             "popup_days": 30,
             "popup_title": "Sign up and save",
-            "popup_text": "<p>Entice customers to sign up for your mailing list with discounts or exclusive offers. Include an image for extra impact.<\/p>",
+            "popup_text": "<p>Entice customers to sign up for your mailing list with discounts or exclusive offers. Include an image for extra impact.</p>",
             "color_scheme": "3",
             "enable_newsletter": true,
             "button_label": "Optional button",
@@ -1021,8 +1026,7 @@
         },
         "recently-viewed": {
           "type": "recently-viewed",
-          "settings": {
-          }
+          "settings": {}
         },
         "toolbar": {
           "type": "toolbar",
@@ -1065,7 +1069,7 @@
           ],
           "settings": {
             "show_newsletter": true,
-            "newsletter_richtext": "<p>Subscribe today and get 10% off your first purchase<\/p>",
+            "newsletter_richtext": "<p>Subscribe today and get 10% off your first purchase</p>",
             "show_copyright": true
           }
         },
